@@ -23,45 +23,6 @@ project/
     └── app.js         # Frontend JavaScript logic
 ```
 
-## Setup Instructions
-
-### Prerequisites
-- Node.js (v14 or higher)
-- npm (Node Package Manager)
-- News API key from https://newsapi.org/
-
-### Installation Steps
-
-1. **Extract or Clone the Project**
-   ```bash
-   cd random-user-api-assignment
-   ```
-
-2. **Install Dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Configure Environment Variables**
-   - Create a `.env` file in the root directory
-   - Add your News API key:
-     ```
-     NEWS_API_KEY=your_actual_api_key_here
-     ```
-   - Get a free API key from https://newsapi.org/register
-
-4. **Start the Server**
-   ```bash
-   npm start
-   ```
-   
-   Or for development with auto-restart:
-   ```bash
-   npm run dev
-   ```
-
-5. **Access the Application**
-   - Open your browser and navigate to: `http://localhost:3000`
 
 ## API Usage Details
 
@@ -132,30 +93,3 @@ The application handles various error scenarios:
    - Country information with flag
    - Exchange rates (if available)
    - News headlines (requires API key)
-
-## Troubleshooting
-
-### News not showing
-- Verify NEWS_API_KEY is set in .env file
-- Check API key is valid at https://newsapi.org/
-- Ensure .env file is in root directory
-
-### Server won't start
-- Check port 3000 is not in use
-- Verify all dependencies are installed
-- Check Node.js version (v14+)
-
-### Exchange rates not displaying
-- Some currencies may not be available in the API
-- Check console for error messages
-
-## Future Enhancements
-- Add CSS styling for better visual appeal
-- Implement caching to reduce API calls
-- Add more filtering options for news
-- Include weather information
-- Add user favorites/history feature
-
-
-## License
-This project is created for educational purposes as part of Assignment 2.
